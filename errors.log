@@ -1,0 +1,2 @@
+InvalidFileNameException | Catalog file must end with txt | Java
+InsufficientArgumentsException | At least 2 arguments are required | invalid input
